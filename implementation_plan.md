@@ -6,7 +6,7 @@
 
 ## 1. 專案多頁檔案目錄結構樹
 
-本專案採扁平化多頁架構，根目錄僅包含 4 個 HTML 分頁、1 份共用樣式表、1 份共用腳本、1 個圖片素材資料夾（以及專案規格文件 `PRD.md`）。**絕不包含** `package.json`、`node_modules`、`vite.config.*`、`next.config.*`、`tsconfig.json` 或任何前端框架／打包工具設定檔。
+本專案採扁平化根目錄架構，僅包含 4 個 HTML 分頁、1 份共用樣式表、1 份共用腳本、1 個圖片素材資料夾（以及專案規格文件 `PRD.md`）。**絕不包含** `package.json`、`node_modules`、`vite.config.*`、`next.config.*`、`tsconfig.json` 或任何前端框架／打包工具設定檔。
 
 ```text
 skyward-aviation/
@@ -17,4 +17,4 @@ skyward-aviation/
 ├── contact.html        # 分頁 4：參觀資訊與預約（開館/票價資訊、線上導覽預約表單、FAQ 手風琴）
 ├── style.css           # 全站唯一外部共用樣式表（:root 變數、Flexbox/Grid 佈局、RWD 斷點）
 ├── script.js           # 全站唯一外部共用腳本（手機版選單開合、機隊篩選、FAQ 摺疊、表單回饋）
-└── img/                # 全站本機圖片素材資料夾（以同層級相對路徑 img/xxx.jpg 或 img/xxx.png 引用）
+└── img/                # 全站本機圖片素材資料夾（以相對路徑 img/xxx.jpg 或 img/xxx.png 引用）

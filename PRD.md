@@ -38,7 +38,7 @@
 * **硬派工藝與博物館典藏感 (Curated Museum Craft)**
 
 ### 3.2 核心色彩計畫 (Color Palette)
-所有色票必須統一宣告於外部 `style.css` 的 `:root` 區塊中管理：
+所有色票必須統一宣告於外部共用 `style.css` 的 `:root` 區塊中管理：
 * **主色調 — 深邃平流層藍 (`--color-primary: #0B192C`)：** 用於頁首導覽列、頁尾與深色背景區塊，營造高空夜航與專業航太權威感。
 * **輔助色 — 航電雷達青 (`--color-secondary: #1E3E62` / `--color-accent: #00A8E8`)：** `#1E3E62` 用於卡片底色與次級區塊區隔；`#00A8E8`（高對比亮青色）用於主要行動呼籲按鈕（CTA）、導覽列 `active` 狀態指示條與機型篩選啟用標籤。
 * **背景與文字對比色 — 雲層白與儀表板灰 (`--color-bg-light: #F4F7FA` / `--color-text-dark: #1A202C` / `--color-text-light: #E2E8F0`)：** 確保圖鑑內文與技術規格表格具備 WCAG AA 級以上的高可讀性對比度。
@@ -59,8 +59,6 @@
   4. 參觀資訊與預約 (`contact.html`)
 * **`active` 狀態視覺規範：** 每個 HTML 頁面必須在對應當前頁面的 `<a>` 標籤上明確加上 `class="nav-link active"` 與 `aria-current="page"` 屬性。CSS 樣式需呈現亮青色（`#00A8E8`）文字與底部 `3px` 實線指示條，讓使用者在任何分頁都能精準辨識所在位置。
 * **全站統一 Footer：** 包含場館地址、開館時間摘要、快速分頁連結與版權宣告。
-
----
 
 ### 4.2 各分頁核心區塊階層 (Page Specifications)
 
@@ -102,7 +100,7 @@
    * 雙欄佈局：左側為開館時間、休館日與場館地址／大眾運輸指引；右側為結構化票價表格（全票、學生／航空迷優待票、親子套票、未滿 6 歲免票說明）。
 2. **線上導覽預約表單 (`<section class="booking-section">`)：**
    * 語意化 `<form>` 包含欄位：預約人姓名（必填）、聯絡 Email（必填）、參觀日期（`<input type="date">` 必填）、參觀人數與票種選擇（`<select>`）、預約時段（上午場／下午場）、備註需求。
-   * 透過原生 JavaScript 進行前端基礎欄位驗證與送出後即時顯示「預約申請已收到」確認訊息框（無需後端資料庫即可展示完整互動回饋）。
+   * 透過原生 JavaScript 進行前端基礎欄位驗證與送出後即時顯示「預約申請已收到」確認訊息框。
 3. **常見問題手風琴摺疊區 (`<section class="faq-section">`)：**
    * 內含 4–5 個高頻問題（如：館內是否可拍照與使用腳架、模擬駕駛艙是否需額外現場排隊、館內無障礙與嬰兒車動線、停車場收費標準）。
    * 透過原生 JavaScript 實現點擊問題標題展開／收合答案面板的 Accordion 互動。
@@ -111,17 +109,8 @@
 
 ## 5. 技術規格與架構護欄 (Technical Requirements & Guardrails)
 
-### 5.1 檔案目錄與多頁相對路徑規範
-全站採用扁平化根目錄結構，所有 HTML 頁面位於同一層級，確保跨頁連結與資源引用路徑完全一致且無破圖風險：
-
-```text
-skyward-aviation/
-├── PRD.md
-├── index.html          # 首頁
-├── fleet.html          # 經典機隊
-├── tech.html           # 航空科技與體驗
-├── contact.html        # 參觀資訊與預約
-├── css/
-│   └── style.css       # 全站唯一外部共用樣式表
-└── js/
-    └── script.js       # 全站唯一外部共用腳本
+* **多頁式純靜態架構：** 共 4 個獨立 HTML 檔案（`index.html`、`fleet.html`、`tech.html`、`contact.html`），頁面間一律使用乾淨相對路徑連結（如 `href="fleet.html"`、`href="tech.html"`、`href="contact.html"`，開頭不加斜線 `/`）。
+* **語意化標籤與根目錄結構：** 全面採用 HTML5 語意標籤（`<header>`、`<nav>`、`<main>`、`<section>`、`<article>`、`<footer>`），避免無意義的 `<div>` 堆疊；根目錄直接放置 `style.css`、`script.js` 與 `img/` 素材資料夾。
+* **外部共用樣式表 (`style.css`)：** 落實結構與視覺分離，於 `:root` 集中定義全站色彩變數與字體設定，並使用 Flexbox、CSS Grid 與 `@media (max-width: 768px)` 響應式斷點，讓手機端自動轉為單欄排版。
+* **外部共用互動腳本 (`script.js`)：** 採用原生 JavaScript（Vanilla JS DOM API）由全站 4 個頁面統一引入，負責手機版（`< 768px`）導覽列選單開合，以及機隊篩選、FAQ 摺疊與預約表單回饋等互動邏輯。
+* **技術紅線 (Negative Constraints)：** 嚴格禁止引入 Vue、React、Next.js、Angular、Vite、Tailwind CSS 或任何需 `npm` / Node.js 編譯打包的前端框架與工具鏈，亦禁止產生 `package.json` 或 `node_modules`，確保全站可於標準瀏覽器與 GitHub Pages 直接運行。
