@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>參觀資訊與預約｜天際航空圖鑑館 Skyward Aviation</title>
+  <meta name="description" content="查詢天際航空圖鑑館開放時間、票價與交通資訊，填寫線上導覽預約表單並瀏覽常見問題。">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="天際航空圖鑑館首頁">
+        <span class="brand-logo__title">天際航空圖鑑館</span>
+        <span class="brand-logo__sub">SKYWARD AVIATION</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="切換導覽選單"
+      >
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="主導覽列">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link">首頁</a>
+          </li>
+          <li class="nav-item">
+            <a href="fleet.html" class="nav-link">經典機隊</a>
+          </li>
+          <li class="nav-item">
+            <a href="tech.html" class="nav-link">航空科技與體驗</a>
+          </li>
+          <li class="nav-item">
+            <a href="contact.html" class="nav-link active" aria-current="page">參觀資訊與預約</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner" aria-labelledby="contact-banner-title">
+      <div class="container">
+        <span class="hero-section__eyebrow">VISIT &amp; BOOKING</span>
+        <h1 id="contact-banner-title" class="section-heading">參觀資訊與預約</h1>
+        <p class="section-lead">
+          掌握開放時段、票價方案與交通方式，並可提前完成個人或親子團體導覽預約。
+        </p>
+      </div>
+    </section>
+
+    <section class="featured-fleet-section" aria-labelledby="visit-info-title">
+      <div class="container">
+        <h2 id="visit-info-title" class="section-heading">票價與交通資訊</h2>
+        <div class="fleet-grid">
+          <article class="aircraft-card">
+            <figure class="aircraft-card__media">
+              <img src="img/museum-hall.jpg" alt="天際航空圖鑑館挑高展廳空間">
+            </figure>
+            <div class="aircraft-card__body">
+              <span class="aircraft-card__badge">HOURS &amp; ACCESS</span>
+              <h3 class="aircraft-card__title">開放時間與交通</h3>
+              <p class="aircraft-card__desc">
+                週二至週日 09:30–17:30（週一休館）。地址：航太園區大道 88 號（範例），搭乘捷運至航空站步行 6 分鐘可達，地下室設有訪客停車位。
+              </p>
+              <a href="fleet.html" class="text-link">先看展區機型清單 →</a>
+            </div>
+          </article>
+
+          <article class="aircraft-card">
+            <div class="aircraft-card__body">
+              <span class="aircraft-card__badge">ADMISSION</span>
+              <h3 class="aircraft-card__title">票價一覽</h3>
+              <ul class="footer-links">
+                <li>全票：NT$ 280</li>
+                <li>學生／航空迷優待票：NT$ 200</li>
+                <li>親子套票（1 大 1 小）：NT$ 420</li>
+                <li>未滿 6 歲兒童：免費入館</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="aircraft-card">
+            <div class="aircraft-card__body">
+              <span class="aircraft-card__badge">GUIDED TOUR</span>
+              <h3 class="aircraft-card__title">定時導覽場次</h3>
+              <ul class="footer-links">
+                <li>上午場：10:30（經典機隊與引擎）</li>
+                <li>下午場：14:30（氣動力與模擬艙）</li>
+                <li>洽詢信箱：service@skyward-aviation.example</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-section" aria-labelledby="booking-title">
+      <div class="container">
+        <h2 id="booking-title" class="section-heading">線上導覽預約表單</h2>
+        <form class="booking-form" novalidate>
+          <div class="stat-card">
+            <label for="visitorName">預約人姓名（必填）</label>
+            <input id="visitorName" name="visitorName" type="text" required>
+
+            <label for="visitorEmail">聯絡 Email（必填）</label>
+            <input id="visitorEmail" name="visitorEmail" type="email" required>
+
+            <label for="visitDate">參觀日期（必填）</label>
+            <input id="visitDate" name="visitDate" type="date" required>
+
+            <label for="ticketType">票種與人數</label>
+            <select id="ticketType" name="ticketType">
+              <option value="adult-1">全票 1 張</option>
+              <option value="family-2">親子套票（1 大 1 小）</option>
+              <option value="student-1">學生／優待票 1 張</option>
+            </select>
+
+            <label for="tourSlot">導覽時段</label>
+            <select id="tourSlot" name="tourSlot">
+              <option value="morning">上午場 10:30</option>
+              <option value="afternoon">下午場 14:30</option>
+            </select>
+
+            <label for="notes">備註需求</label>
+            <textarea id="notes" name="notes" rows="3"></textarea>
+
+            <button type="submit" class="btn btn-primary">送出預約申請</button>
+          </div>
+          <p class="booking-feedback stat-card" role="status" aria-live="polite" hidden></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="featured-fleet-section" aria-labelledby="faq-title">
+      <div class="container">
+        <h2 id="faq-title" class="section-heading">常見問題 (FAQ)</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button
+              type="button"
+              class="btn btn-outline-light faq-trigger"
+              aria-expanded="false"
+              aria-controls="faq-panel-1"
+            >
+              館內是否可以拍照與使用腳架？
+            </button>
+            <div id="faq-panel-1" class="faq-panel" hidden>
+              <p>多數展區可手持拍照；為維護動線安全，尖峰時段不建議架設落地式三腳架。</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button
+              type="button"
+              class="btn btn-outline-light faq-trigger"
+              aria-expanded="false"
+              aria-controls="faq-panel-2"
+            >
+              模擬駕駛艙是否需要另外預約？
+            </button>
+            <div id="faq-panel-2" class="faq-panel" hidden>
+              <p>全動式模擬駕駛艙採定時梯次體驗，建議於入館服務台或本頁預約表單備註登記。</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button
+              type="button"
+              class="btn btn-outline-light faq-trigger"
+              aria-expanded="false"
+              aria-controls="faq-panel-3"
+            >
+              展館是否提供無障礙與嬰兒車動線？
+            </button>
+            <div id="faq-panel-3" class="faq-panel" hidden>
+              <p>全館配置無障礙電梯、坡道與哺集乳室，嬰兒車可順暢通行各主要展區。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2 class="footer-heading">天際航空圖鑑館 Skyward Aviation</h2>
+        <p>致力於保存經典航空工程史料與提供沉浸式飛行科普體驗的展示場館。</p>
+      </div>
+      <div>
+        <h2 class="footer-heading">快速導覽</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">首頁</a></li>
+          <li><a href="fleet.html">經典機隊</a></li>
+          <li><a href="tech.html">航空科技與體驗</a></li>
+          <li><a href="contact.html">參觀資訊與預約</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-heading">參觀摘要</h2>
+        <ul class="footer-links">
+          <li>週二至週日 09:30–17:30</li>
+          <li>週一休館（國定假日另行公告）</li>
+          <li>service@skyward-aviation.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span class="mono">© 2026 Skyward Aviation Archive</span>
+      <span>純靜態多頁架構示範</span>
+    </div>
+  </footer>
+</body>
+</html>

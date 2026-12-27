@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>首頁｜天際航空圖鑑館 Skyward Aviation</title>
+  <meta name="description" content="天際航空圖鑑館官方網站，收錄經典螺旋槳客機、噴射時代與超音速機型圖鑑，提供航空科技導覽與線上參觀預約。">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="天際航空圖鑑館首頁">
+        <span class="brand-logo__title">天際航空圖鑑館</span>
+        <span class="brand-logo__sub">SKYWARD AVIATION</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="切換導覽選單"
+      >
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="主導覽列">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link active" aria-current="page">首頁</a>
+          </li>
+          <li class="nav-item">
+            <a href="fleet.html" class="nav-link">經典機隊</a>
+          </li>
+          <li class="nav-item">
+            <a href="tech.html" class="nav-link">航空科技與體驗</a>
+          </li>
+          <li class="nav-item">
+            <a href="contact.html" class="nav-link">參觀資訊與預約</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-section" aria-labelledby="hero-title">
+      <div class="hero-section__media" aria-hidden="true">
+        <img src="img/hero-skyward.jpg" alt="深藍平流層暮色下的經典客機剪影">
+      </div>
+      <div class="hero-section__overlay" aria-hidden="true"></div>
+      <div class="container hero-section__content">
+        <span class="hero-section__eyebrow">AEROSPACE ARCHIVE &amp; EXPERIENCE</span>
+        <h1 id="hero-title" class="hero-section__title">穿越雲層的百年航太工藝</h1>
+        <p class="hero-section__subtitle">
+          結合實體典藏展館與結構化經典機型圖鑑，帶你從活塞螺旋槳時代、噴射客機黎明一路探索至超音速與現代航電科技。
+        </p>
+        <div class="hero-section__actions">
+          <a href="fleet.html" class="btn btn-primary">探索經典機隊</a>
+          <a href="contact.html" class="btn btn-outline-light">立即預約參觀</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-section" aria-label="館藏亮點數據">
+      <div class="container stats-grid">
+        <article class="stat-card">
+          <span class="stat-card__value">32 架</span>
+          <span class="stat-card__label">實體與比例典藏機型</span>
+        </article>
+        <article class="stat-card">
+          <span class="stat-card__value">4 大</span>
+          <span class="stat-card__label">航空演進時代展區</span>
+        </article>
+        <article class="stat-card">
+          <span class="stat-card__value">3 座</span>
+          <span class="stat-card__label">全動式飛行模擬艙</span>
+        </article>
+        <article class="stat-card">
+          <span class="stat-card__value">98%</span>
+          <span class="stat-card__label">親子導覽滿意度</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="featured-fleet-section" aria-labelledby="featured-title">
+      <div class="container">
+        <h2 id="featured-title" class="section-heading">精選三大時代機型</h2>
+        <p class="section-lead">
+          精選最具代表性的歷史機型預覽，完整規格參數與分類篩選請前往經典機隊總覽。
+        </p>
+
+        <div class="fleet-grid">
+          <article class="aircraft-card" data-category="propeller">
+            <figure class="aircraft-card__media">
+              <img src="img/fleet-propeller-dc3.jpg" alt="雙發動機螺旋槳客機停駐於停機坪外觀">
+            </figure>
+            <div class="aircraft-card__body">
+              <span class="aircraft-card__badge">1930s · PROPELLER</span>
+              <h3 class="aircraft-card__title">螺旋槳黃金時代客機</h3>
+              <p class="aircraft-card__desc">
+                奠定跨洲民航航線與全金屬機身標準的經典雙發動機機型。
+              </p>
+              <a href="fleet.html" class="text-link">查看完整圖鑑 →</a>
+            </div>
+          </article>
+
+          <article class="aircraft-card" data-category="commercial">
+            <figure class="aircraft-card__media">
+              <img src="img/fleet-jet-707.jpg" alt="早期後掠翼噴射客機於高空巡航">
+            </figure>
+            <div class="aircraft-card__body">
+              <span class="aircraft-card__badge">1950s · JET ERA</span>
+              <h3 class="aircraft-card__title">噴射客機黎明</h3>
+              <p class="aircraft-card__desc">
+                以渦輪噴射動力與後掠翼氣動設計縮短全球飛行時間的里程碑。
+              </p>
+              <a href="fleet.html" class="text-link">查看完整圖鑑 →</a>
+            </div>
+          </article>
+
+          <article class="aircraft-card" data-category="supersonic">
+            <figure class="aircraft-card__media">
+              <img src="img/fleet-supersonic-concorde.jpg" alt="三角翼超音速客機飛行姿態">
+            </figure>
+            <div class="aircraft-card__body">
+              <span class="aircraft-card__badge">1970s · MACH 2+</span>
+              <h3 class="aircraft-card__title">超音速突破</h3>
+              <p class="aircraft-card__desc">
+                結合三角翼與可變仰角機鼻工程，挑戰商業飛行的速度極限。
+              </p>
+              <a href="fleet.html" class="text-link">查看完整圖鑑 →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit-cta-section" aria-labelledby="cta-title">
+      <div class="container visit-cta__inner">
+        <div>
+          <h2 id="cta-title" class="visit-cta__title">規劃你的週末航太探索之旅</h2>
+          <p class="visit-cta__text">
+            提供個人票券、親子套票與定時專人導覽預約，歡迎提前線上登記時段。
+          </p>
+        </div>
+        <a href="contact.html" class="btn btn-primary">前往參觀資訊與預約</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2 class="footer-heading">天際航空圖鑑館 Skyward Aviation</h2>
+        <p>致力於保存經典航空工程史料與提供沉浸式飛行科普體驗的展示場館。</p>
+      </div>
+      <div>
+        <h2 class="footer-heading">快速導覽</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">首頁</a></li>
+          <li><a href="fleet.html">經典機隊</a></li>
+          <li><a href="tech.html">航空科技與體驗</a></li>
+          <li><a href="contact.html">參觀資訊與預約</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-heading">參觀摘要</h2>
+        <ul class="footer-links">
+          <li>週二至週日 09:30–17:30</li>
+          <li>週一休館（國定假日另行公告）</li>
+          <li>service@skyward-aviation.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span class="mono">© 2026 Skyward Aviation Archive</span>
+      <span>純靜態多頁架構示範</span>
+    </div>
+  </footer>
+</body>
+</html>

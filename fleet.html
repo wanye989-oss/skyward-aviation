@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>經典機隊｜天際航空圖鑑館 Skyward Aviation</title>
+  <meta name="description" content="探索天際航空圖鑑館經典機隊總覽，支援民航客機、經典戰機與螺旋槳時代分類篩選與核心規格檢視。">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="天際航空圖鑑館首頁">
+        <span class="brand-logo__title">天際航空圖鑑館</span>
+        <span class="brand-logo__sub">SKYWARD AVIATION</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="切換導覽選單"
+      >
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="主導覽列">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link">首頁</a>
+          </li>
+          <li class="nav-item">
+            <a href="fleet.html" class="nav-link active" aria-current="page">經典機隊</a>
+          </li>
+          <li class="nav-item">
+            <a href="tech.html" class="nav-link">航空科技與體驗</a>
+          </li>
+          <li class="nav-item">
+            <a href="contact.html" class="nav-link">參觀資訊與預約</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner" aria-labelledby="fleet-banner-title">
+      <div class="container">
+        <span class="hero-section__eyebrow">FLEET ARCHIVE</span>
+        <h1 id="fleet-banner-title" class="section-heading">經典機隊圖鑑</h1>
+        <p class="section-lead">
+          依動力與任務時代整理館藏代表機型，點擊上方篩選按鈕可即時切換顯示類別。
+        </p>
+      </div>
+    </section>
+
+    <section class="featured-fleet-section" aria-labelledby="fleet-catalog-title">
+      <div class="container">
+        <h2 id="fleet-catalog-title" class="section-heading">典藏機型總覽</h2>
+
+        <div class="filter-bar" role="group" aria-label="機型分類篩選">
+          <button type="button" class="btn btn-primary filter-btn is-active" data-filter="all" aria-pressed="true">
+            全部機型
+          </button>
+          <button type="button" class="btn btn-outline-light filter-btn" data-filter="commercial" aria-pressed="false">
+            民航客機
+          </button>
+          <button type="button" class="btn btn-outline-light filter-btn" data-filter="military" aria-pressed="false">
+            經典戰機
+          </button>
+          <button type="button" class="btn btn-outline-light filter-btn" data-filter="propeller" aria-pressed="false">
+            螺旋槳時代
+          </button>
+        </div>
+
+        <div class="fleet-grid">
+          <article class="aircraft-card" data-category="propeller">
+            <figure class="aircraft-card__media">
+              <img src="img/fleet-propeller-dc3.jpg" alt="DC-3 雙發動機螺旋槳客機外觀">
+            </figure>
+            <div class="aircraft-card__body">
+              <span class="aircraft-card__badge">PROPELLER · 1935</span>
+              <h3 class="aircraft-card__title">Douglas DC-3</h3>
+              <p class="aircraft-card__desc">
+                全金屬雙發動機客機典範，巡航速度約 333 km/h，翼展 29.0 m，開啟現代定期航線營運。
+              </p>
+              <a href="contact.html" class="text-link">預約展區導覽 →</a>
+            </div>
+          </article>
+
+          <article class="aircraft-card" data-category="commercial">
+            <figure class="aircraft-card__media">
+              <img src="img/fleet-jet-707.jpg" alt="Boeing 707 後掠翼噴射客機">
+            </figure>
+            <div class="aircraft-card__body">
+              <span class="aircraft-card__badge">COMMERCIAL · 1957</span>
+              <h3 class="aircraft-card__title">Boeing 707</h3>
+              <p class="aircraft-card__desc">
+                四發動機後掠翼噴射客機，巡航速度約 965 km/h，翼展 44.4 m，大幅縮短跨洋航程。
+              </p>
+              <a href="contact.html" class="text-link">預約展區導覽 →</a>
+            </div>
+          </article>
+
+          <article class="aircraft-card" data-category="commercial">
+            <figure class="aircraft-card__media">
+              <img src="img/fleet-supersonic-concorde.jpg" alt="超音速三角翼客機巡航姿態">
+            </figure>
+            <div class="aircraft-card__body">
+              <span class="aircraft-card__badge">COMMERCIAL · 1969</span>
+              <h3 class="aircraft-card__title">Concorde 超音速客機</h3>
+              <p class="aircraft-card__desc">
+                採三角翼與可變仰角機鼻設計，巡航達 Mach 2.04，翼展 25.6 m，展現高速氣動工程。
+              </p>
+              <a href="contact.html" class="text-link">預約展區導覽 →</a>
+            </div>
+          </article>
+
+          <article class="aircraft-card" data-category="propeller">
+            <figure class="aircraft-card__media">
+              <img src="img/fleet-fighter-p51.jpg" alt="P-51 螺旋槳戰鬥機金屬機身側面">
+            </figure>
+            <div class="aircraft-card__body">
+              <span class="aircraft-card__badge">PROPELLER · 1940</span>
+              <h3 class="aircraft-card__title">P-51 Mustang</h3>
+              <p class="aircraft-card__desc">
+                層流翼型與液冷引擎代表作，極速約 703 km/h，翼展 11.3 m，兼具航程與操控靈敏度。
+              </p>
+              <a href="contact.html" class="text-link">預約展區導覽 →</a>
+            </div>
+          </article>
+
+          <article class="aircraft-card" data-category="military">
+            <figure class="aircraft-card__media">
+              <img src="img/fleet-fighter-f14.jpg" alt="F-14 可變後掠翼噴射戰鬥機">
+            </figure>
+            <div class="aircraft-card__body">
+              <span class="aircraft-card__badge">MILITARY · 1970</span>
+              <h3 class="aircraft-card__title">F-14 Tomcat</h3>
+              <p class="aircraft-card__desc">
+                雙發動機可變後掠翼艦載戰機，極速超過 Mach 2.3，可依飛行階段調整機翼後掠角。
+              </p>
+              <a href="contact.html" class="text-link">預約展區導覽 →</a>
+            </div>
+          </article>
+
+          <article class="aircraft-card" data-category="commercial">
+            <figure class="aircraft-card__media">
+              <img src="img/fleet-widebody-747.jpg" alt="747 雙層廣體客機正面偏側視角">
+            </figure>
+            <div class="aircraft-card__body">
+              <span class="aircraft-card__badge">COMMERCIAL · 1969</span>
+              <h3 class="aircraft-card__title">Boeing 747-400</h3>
+              <p class="aircraft-card__desc">
+                標誌性上層駝峰廣體客機，翼展 64.4 m，巡航速度約 913 km/h，推動大眾化長程航空。
+              </p>
+              <a href="contact.html" class="text-link">預約展區導覽 →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit-cta-section" aria-labelledby="fleet-cta-title">
+      <div class="container visit-cta__inner">
+        <div>
+          <h2 id="fleet-cta-title" class="visit-cta__title">想近距離了解引擎與座艙結構？</h2>
+          <p class="visit-cta__text">
+            搭配航空科技與體驗展區，從氣流原理到模擬飛行一次掌握。
+          </p>
+        </div>
+        <a href="tech.html" class="btn btn-primary">前往航空科技與體驗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2 class="footer-heading">天際航空圖鑑館 Skyward Aviation</h2>
+        <p>致力於保存經典航空工程史料與提供沉浸式飛行科普體驗的展示場館。</p>
+      </div>
+      <div>
+        <h2 class="footer-heading">快速導覽</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">首頁</a></li>
+          <li><a href="fleet.html">經典機隊</a></li>
+          <li><a href="tech.html">航空科技與體驗</a></li>
+          <li><a href="contact.html">參觀資訊與預約</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-heading">參觀摘要</h2>
+        <ul class="footer-links">
+          <li>週二至週日 09:30–17:30</li>
+          <li>週一休館（國定假日另行公告）</li>
+          <li>service@skyward-aviation.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span class="mono">© 2026 Skyward Aviation Archive</span>
+      <span>純靜態多頁架構示範</span>
+    </div>
+  </footer>
+</body>
+</html>
